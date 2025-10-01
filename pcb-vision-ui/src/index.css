@@ -1,0 +1,7 @@
+/* eslint-disable @tailwindcss/no-unknown-at-rules */
+/* @tailwindcss base; @tailwindcss components; @tailwindcss utilities; */
+@import "tailwindcss";
+
+/* optional: keep dark look while testing */
+:root { color-scheme: dark; }
+

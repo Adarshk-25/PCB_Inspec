@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+*.log
+last_frame.jpg
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+
+# Model checkpoints generated at runtime
+runs/
+
+# FastAPI caches
+*.sqlite3
+
+# Node / Vite
+pcb-vision-ui/node_modules/
+pcb-vision-ui/.vite/
+pcb-vision-ui/dist/
+pcb-vision-ui/.turbo/
+pcb-vision-ui/.eslintcache
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
